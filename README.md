@@ -1,1 +1,1 @@
-Real time - AI powered cyberbullying detection
+**Real time cyberbullying detection**
